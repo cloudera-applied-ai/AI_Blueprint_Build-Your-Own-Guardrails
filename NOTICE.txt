@@ -1,0 +1,3447 @@
+================================================================================
+================================================================================
+
+   Third-Party Software for https://github.com/SuperEllipse/ai-guardrails.git
+
+--------------------------------------------------------------------------------
+
+The product or component covered by this notice file is subject to copyright owned by Cloudera, the Apache Software Foundation or other third parties, as applicable, and the copyright owner reserves all rights.
+
+The following notices and licenses apply to various third party software packages, including open source software packages, which are distributed with the product identified in this file or accompanying this file.  Such product (i) may not include all of the referenced third party software packages or include only a portion of a given package and (ii) may also include other components, which may contain additional third party software packages as identified in their separate respective notice files.
+
+To the extent required by the license associated with a third party software package, Cloudera, Inc. will provide a copy of the third party software package’s source code upon request and at a reasonable fee.  All requests for source code must be made in writing and mailed to "Cloudera, Inc., ATTN: Legal Dept.,5470 Great America Pkwy, Santa Clara, CA 95054" and include the following information: (i) the name and version number of the covered binary, (ii) name and the version number of the Cloudera product containing the covered binary, (iii) your name, (iv) your company or organization name (if applicable), (v) the license under which you are requesting the source code to be provided, and (vi) your return mailing and email address (if available).
+
+The following 3rd-party software packages may be used by or distributed with https://github.com/SuperEllipse/ai-guardrails.git. Any information relevant to third-party vendors listed below are collected using common, reasonable means.
+
+Date generated: 2026-12-1
+
+Revision ID: 358e7a2362c90c6188f00bd7bb2ee4e0eb304cdc
+
+================================================================================
+================================================================================
+
+
+
+================================================================================
+
+                                  Dependencies
+
+================================================================================
+
+- @types/debug (4.1.13) [MIT]
+- @types/mdast (4.0.4) [MIT]
+- @types/ms (2.1.0) [MIT]
+- @types/unist (3.0.3) [MIT]
+- bail (2.0.2) [MIT]
+- ccount (2.0.1) [MIT]
+- character-entities (2.0.2) [MIT]
+- crewai (1.15.44) [MIT]
+- debug (4.4.3) [MIT]
+- decode-named-character-reference (1.3.0) [MIT]
+- dequal (2.0.3) [MIT]
+- devlop (1.1.0) [MIT]
+- en-core-web-lg () []
+- escape-string-regexp (5.0.0) [MIT]
+- extend (3.0.2) [MIT]
+- fastapi (0.165.0) [MIT, Apache-2.0]
+- httpx (0.28.1) [BSD-3-Clause]
+- is-plain-obj (4.1.0) [MIT]
+- longest-streak (3.1.0) [MIT]
+- markdown-table (3.0.4) [MIT]
+- mdast-util-find-and-replace (3.0.4) [MIT]
+- mdast-util-from-markdown (2.1.0) [MIT]
+- mdast-util-gfm (3.1.0) [MIT]
+- mdast-util-gfm-autolink-literal (2.0.1) [MIT]
+- mdast-util-gfm-footnote (2.1.0) [MIT]
+- mdast-util-gfm-strikethrough (2.0.1) [MIT]
+- mdast-util-gfm-table (2.0.0) [MIT]
+- mdast-util-gfm-task-list-item (2.0.0) [MIT]
+- mdast-util-phrasing (4.1.0) [MIT]
+- mdast-util-to-markdown (2.2.1) [MIT]
+- mdast-util-to-string (4.0.0) [MIT]
+- micromark (4.0.3) [MIT]
+- micromark-core-commonmark (2.0.4) [MIT]
+- micromark-extension-gfm (3.0.0) [MIT]
+- micromark-extension-gfm-autolink-literal (2.1.0) [MIT]
+- micromark-extension-gfm-footnote (2.1.0) [MIT]
+- micromark-extension-gfm-strikethrough (2.1.0) [MIT]
+- micromark-extension-gfm-table (2.1.2) [MIT]
+- micromark-extension-gfm-tagfilter (2.0.0) [MIT]
+- micromark-extension-gfm-task-list-item (2.1.0) [MIT]
+- micromark-factory-destination (2.0.1) [MIT]
+- micromark-factory-label (2.0.1) [MIT]
+- micromark-factory-space (2.1.0) [MIT]
+- micromark-factory-title (2.0.1) [MIT]
+- micromark-factory-whitespace (2.0.1) [MIT]
+- micromark-util-character (2.1.1) [MIT]
+- micromark-util-chunked (2.0.1) [MIT]
+- micromark-util-classify-character (2.0.1) [MIT]
+- micromark-util-combine-extensions (2.0.1) [MIT]
+- micromark-util-decode-numeric-character-reference (2.0.2) [MIT]
+- micromark-util-decode-string (2.0.1) [MIT]
+- micromark-util-edit-map (1.0.0) [MIT]
+- micromark-util-encode (2.0.1) [MIT]
+- micromark-util-html-tag-name (2.0.1) [MIT]
+- micromark-util-normalize-identifier (2.0.1) [MIT]
+- micromark-util-resolve-all (2.0.1) [MIT]
+- micromark-util-sanitize-uri (2.0.1) [MIT]
+- micromark-util-subtokenize (2.1.0) [MIT]
+- micromark-util-symbol (2.0.1) [MIT]
+- micromark-util-types (2.0.3) [MIT]
+- ms (2.1.3) [MIT]
+- nemoguardrails (0.25.0) [Apache-2.0, MIT]
+- openai (2.54.0) [Apache-2.0]
+- presidio-analyzer (2.2.366) [MIT]
+- presidio-anonymizer (2.2.366) [MIT]
+- pysqlite3-binary (0.5.4.post2) [zlib-acknowledgement, Zlib]
+- python-dotenv (1.2.4) [BSD-3-Clause]
+- PyYAML (6.0.4) [MIT]
+- react (19.3.1) [MIT]
+- react-dom (19.3.1) [MIT]
+- remark-gfm (4.0.1) [MIT]
+- remark-parse (11.0.0) [MIT]
+- remark-stringify (11.0.0) [MIT]
+- scheduler (0.28.0) [MIT]
+- spacy (3.8.18) [MIT, BSD-3-Clause, Apache-2.0, CC-BY-4.0]
+- trough (2.2.0) [MIT]
+- unified (11.0.5) [MIT]
+- unist-util-is (6.0.1) [MIT]
+- unist-util-stringify-position (4.0.0) [MIT]
+- unist-util-visit (5.2.0) [MIT]
+- unist-util-visit-parents (6.1.0) [MIT]
+- uvicorn (0.54.0) [BSD-3-Clause]
+- vfile (6.0.3) [MIT]
+- vfile-message (4.0.3) [MIT]
+- zwitch (2.0.4) [MIT]
+
+--------------------------------------------------------------------------------
+Package Title: @types/debug (4.1.13)
+
+Package Locator: npm+@types/debug$4.1.13
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+TypeScript definitions for debug
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c)  Microsoft Corporation.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Microsoft Corporation.
+
+* Package Info *
+
+Authors: ts-npm-types@microsoft.com
+Package Manager: NPM
+Project URL: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/debug
+Package Download URL: https://registry.npmjs.org/@types/debug/-/debug-4.1.13.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > @types/debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > @types/debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > @types/debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > @types/debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > @types/debug > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > @types/debug
+
+--------------------------------------------------------------------------------
+Package Title: @types/mdast (4.0.4)
+
+Package Locator: npm+@types/mdast$4.0.4
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+TypeScript definitions for mdast
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c)  Microsoft Corporation.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Microsoft Corporation.
+
+* Package Info *
+
+Authors: ts-npm-types@microsoft.com
+Package Manager: NPM
+Project URL: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/mdast
+Package Download URL: https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > mdast-util-to-string > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > @types/mdast > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > mdast-util-phrasing > @types/mdast
+
+--------------------------------------------------------------------------------
+Package Title: @types/ms (2.1.0)
+
+Package Locator: npm+@types/ms$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+TypeScript definitions for ms
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c)  Microsoft Corporation.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Microsoft Corporation.
+
+* Package Info *
+
+Authors: ts-npm-types@microsoft.com
+Package Manager: NPM
+Project URL: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/ms
+Package Download URL: https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > @types/debug > @types/ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > @types/debug > @types/ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > @types/debug > @types/ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > @types/debug > @types/ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > @types/debug > @types/ms > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > @types/debug > @types/ms
+
+--------------------------------------------------------------------------------
+Package Title: @types/unist (3.0.3)
+
+Package Locator: npm+@types/unist$3.0.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+TypeScript definitions for unist
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c)  Microsoft Corporation.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Microsoft Corporation.
+
+* Package Info *
+
+Authors: ts-npm-types@microsoft.com
+Package Manager: NPM
+Project URL: https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/unist
+Package Download URL: https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > @types/unist > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > unist-util-stringify-position > @types/unist > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > @types/mdast > @types/unist > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > unist-util-is > @types/unist > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > unist-util-visit-parents > @types/unist > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > @types/unist > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > unist-util-visit > @types/unist > remark-gfm > unified > @types/unist > remark-gfm > unified > vfile > @types/unist > remark-gfm > unified > vfile > vfile-message > @types/unist
+
+--------------------------------------------------------------------------------
+Package Title: bail (2.0.2)
+
+Package Locator: npm+bail$2.0.2
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Throw a given error
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://www.npmjs.com/package/bail
+Package Download URL: https://registry.npmjs.org/bail/-/bail-2.0.2.tgz
+Dependency Path: remark-gfm > remark-parse > unified > bail > remark-gfm > remark-stringify > unified > bail > remark-gfm > unified > bail
+
+--------------------------------------------------------------------------------
+Package Title: ccount (2.0.1)
+
+Package Locator: npm+ccount$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Count how often a character (or substring) is used in a string
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://www.npmjs.com/package/ccount
+Package Download URL: https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > ccount
+
+--------------------------------------------------------------------------------
+Package Title: character-entities (2.0.2)
+
+Package Locator: npm+character-entities$2.0.2
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Map of named character references
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/wooorm/character-entities#readme
+Package Download URL: https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-decode-string > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > character-entities > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > character-entities > remark-gfm > remark-stringify > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > character-entities
+
+--------------------------------------------------------------------------------
+Package Title: crewai (1.15.44)
+
+Package Locator: pip+crewai$1.15.44
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+Cutting-edge framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- PKG-INFO
+- README.md
+--------------------------------------------------------------------------------
+
+* Package Info *
+
+Authors: Joao Moura <joao@crewai.com>
+Package Manager: Pip
+Project URL: https://pypi.org/project/crewai/
+Package Download URL: https://files.pythonhosted.org/packages/ed/09/8b67ef1f74fd0fafae81b56323e1c7ad57b938d4c9d7e8f54fda69c98a47/crewai-1.15.44.tar.gz
+Dependency Path: crewai
+
+--------------------------------------------------------------------------------
+Package Title: debug (4.4.3)
+
+Package Locator: npm+debug$4.4.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Lightweight debugging utility for Node.js and the browser
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c) 2014-2017 TJ Holowaychuk <tj@vision-media.ca>
+  - Copyright (c) 2018-2021 Josh Junon
+- package.json
+- README.md
+  - Copyright (c) 2014-2017 TJ Holowaychuk &lt;tj@vision-media.ca&gt;
+  - Copyright (c) 2018-2021 Josh Junon
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2014-2017 TJ Holowaychuk <tj@vision-media.ca>
+- Copyright (c) 2018-2021 Josh Junon
+- Copyright (c) 2014-2017 TJ Holowaychuk &lt;tj@vision-media.ca&gt;
+
+* Package Info *
+
+Authors: nathan@tootallnate.net, npm@josh.junon.me
+Package Manager: NPM
+Project URL: https://github.com/debug-js/debug#readme
+Package Download URL: https://registry.npmjs.org/debug/-/debug-4.4.3.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > debug > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > debug > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > debug
+
+--------------------------------------------------------------------------------
+Package Title: decode-named-character-reference (1.3.0)
+
+Package Locator: npm+decode-named-character-reference$1.3.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Decode named character references
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/wooorm/decode-named-character-reference#readme
+Package Download URL: https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.3.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-decode-string > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference > remark-gfm > remark-stringify > mdast-util-to-markdown > micromark-util-decode-string > decode-named-character-reference
+
+--------------------------------------------------------------------------------
+Package Title: dequal (2.0.3)
+
+Package Locator: npm+dequal$2.0.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+A tiny (304B to 489B) utility for check for deep equality
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+
+* Package Info *
+
+Authors: luke@lukeed.com
+Package Manager: NPM
+Project URL: https://github.com/lukeed/dequal#readme
+Package Download URL: https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > devlop > dequal > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > devlop > dequal > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > devlop > dequal > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > devlop > dequal > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > devlop > dequal > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > devlop > dequal > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > devlop > dequal > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > devlop > dequal > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough > devlop > dequal > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-table > devlop > dequal
+
+--------------------------------------------------------------------------------
+Package Title: devlop (1.1.0)
+
+Package Locator: npm+devlop$1.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Do things in development and nothing otherwise
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2023 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2023 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/wooorm/devlop#readme
+Package Download URL: https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > devlop > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > devlop > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > devlop > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > devlop > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > devlop > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > devlop > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > devlop > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > devlop > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough > devlop > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-table > devlop
+
+--------------------------------------------------------------------------------
+Package Title: en-core-web-lg
+
+Package Locator: pip+en-core-web-lg$
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+* Package Info *
+
+Package Manager: Pip
+Dependency Path: en-core-web-lg
+
+--------------------------------------------------------------------------------
+Package Title: escape-string-regexp (5.0.0)
+
+Package Locator: npm+escape-string-regexp$5.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Escape RegExp special characters
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+
+* Package Info *
+
+Authors: sindresorhus@gmail.com
+Package Manager: NPM
+Project URL: https://www.npmjs.com/package/escape-string-regexp
+Package Download URL: https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-5.0.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > escape-string-regexp
+
+--------------------------------------------------------------------------------
+Package Title: extend (3.0.2)
+
+Package Locator: npm+extend$3.0.2
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Port of jQuery.extend for node.js and the browser
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c) 2014 Stefan Thomas
+- package.json
+- README.md
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2014 Stefan Thomas
+
+* Package Info *
+
+Authors: justmoon@members.fsf.org, ljharb@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/justmoon/node-extend#readme
+Package Download URL: https://registry.npmjs.org/extend/-/extend-3.0.2.tgz
+Dependency Path: remark-gfm > remark-parse > unified > extend > remark-gfm > remark-stringify > unified > extend > remark-gfm > unified > extend
+
+--------------------------------------------------------------------------------
+Package Title: fastapi (0.165.0)
+
+Package Locator: pip+fastapi$0.165.0
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+FastAPI framework, high performance, easy to learn, fast to code, ready for production
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c) 2018 Sebastián Ramírez
+--------------------------------------------------------------------------------
+
+* Other Licenses *
+Apache-2.0
+--------------------------------------------------------------------------------
+File matches:
+- fastapi/applications.py
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2018 Sebastián Ramírez
+
+* Package Info *
+
+Authors: Sebastián Ramírez <tiangolo@gmail.com>
+Package Manager: Pip
+Project URL: https://pypi.org/project/fastapi/
+Package Download URL: https://files.pythonhosted.org/packages/27/f9/e7820ef181026fea100bde02d811445bf8e883362d7092b6928767147056/fastapi-0.165.0.tar.gz
+Dependency Path: fastapi
+
+--------------------------------------------------------------------------------
+Package Title: httpx (0.28.1)
+
+Package Locator: pip+httpx$0.28.1
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+The next generation HTTP client.
+
+* Declared Licenses *
+BSD-3-Clause
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE.md
+  - Copyright (c) 2019 Encode OSS Ltd](https://www.encode.io/).
+--------------------------------------------------------------------------------
+
+* Copyrights *
+BSD-3-Clause
+- Copyright (c) 2019 Encode OSS Ltd](https://www.encode.io/).
+
+* Package Info *
+
+Authors: Tom Christie <tom@tomchristie.com>
+Package Manager: Pip
+Project URL: https://pypi.org/project/httpx/
+Package Download URL: https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz
+Dependency Path: httpx
+
+--------------------------------------------------------------------------------
+Package Title: is-plain-obj (4.1.0)
+
+Package Locator: npm+is-plain-obj$4.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Check if a value is a plain object
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+
+* Package Info *
+
+Authors: sindresorhus@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/sindresorhus/is-plain-obj#readme
+Package Download URL: https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz
+Dependency Path: remark-gfm > remark-parse > unified > is-plain-obj > remark-gfm > remark-stringify > unified > is-plain-obj > remark-gfm > unified > is-plain-obj
+
+--------------------------------------------------------------------------------
+Package Title: longest-streak (3.1.0)
+
+Package Locator: npm+longest-streak$3.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Count the longest repeating streak of a substring
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2015 Titus Wormer <mailto:tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2015 Titus Wormer <mailto:tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/wooorm/longest-streak#readme
+Package Download URL: https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > longest-streak > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > longest-streak > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > longest-streak > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > longest-streak > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > longest-streak > remark-gfm > remark-stringify > mdast-util-to-markdown > longest-streak
+
+--------------------------------------------------------------------------------
+Package Title: markdown-table (3.0.4)
+
+Package Locator: npm+markdown-table$3.0.4
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Generate a markdown (GFM) table
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/wooorm/markdown-table#readme
+Package Download URL: https://registry.npmjs.org/markdown-table/-/markdown-table-3.0.4.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-table > markdown-table
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-find-and-replace (3.0.4)
+
+Package Locator: npm+mdast-util-find-and-replace$3.0.4
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast utility to find and replace text in a tree
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-find-and-replace#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-find-and-replace/-/mdast-util-find-and-replace-3.0.4.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-from-markdown (2.1.0)
+
+Package Locator: npm+mdast-util-from-markdown$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast utility to parse markdown
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-from-markdown#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > remark-gfm > remark-parse > mdast-util-from-markdown
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-gfm (3.1.0)
+
+Package Locator: npm+mdast-util-gfm$3.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast extension to parse and serialize GFM (GitHub Flavored Markdown)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-gfm#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-gfm/-/mdast-util-gfm-3.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-gfm-autolink-literal (2.0.1)
+
+Package Locator: npm+mdast-util-gfm-autolink-literal$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast extension to parse and serialize GFM autolink literals
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-gfm-autolink-literal#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-gfm-autolink-literal/-/mdast-util-gfm-autolink-literal-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-gfm-footnote (2.1.0)
+
+Package Locator: npm+mdast-util-gfm-footnote$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast extension to parse and serialize GFM footnotes
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-gfm-footnote#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-gfm-footnote/-/mdast-util-gfm-footnote-2.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-gfm-strikethrough (2.0.1)
+
+Package Locator: npm+mdast-util-gfm-strikethrough$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast extension to parse and serialize GFM strikethrough
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-gfm-strikethrough#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-gfm-strikethrough/-/mdast-util-gfm-strikethrough-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-gfm-table (2.0.0)
+
+Package Locator: npm+mdast-util-gfm-table$2.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast extension to parse and serialize GFM tables
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-gfm-table#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-gfm-table/-/mdast-util-gfm-table-2.0.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-table
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-gfm-task-list-item (2.0.0)
+
+Package Locator: npm+mdast-util-gfm-task-list-item$2.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast extension to parse and serialize GFM task list items
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-gfm-task-list-item#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-gfm-task-list-item/-/mdast-util-gfm-task-list-item-2.0.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-phrasing (4.1.0)
+
+Package Locator: npm+mdast-util-phrasing$4.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast utility to check if a node is phrasing content
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2017 Titus Wormer <tituswormer@gmail.com>
+  - Copyright (c) 2017 Victor Felder <victor@draft.li>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2017 Titus Wormer <tituswormer@gmail.com>
+- Copyright (c) 2017 Victor Felder <victor@draft.li>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-phrasing#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > mdast-util-phrasing > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > mdast-util-phrasing > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > mdast-util-phrasing > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > mdast-util-phrasing > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > mdast-util-phrasing > remark-gfm > remark-stringify > mdast-util-to-markdown > mdast-util-phrasing
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-to-markdown (2.2.1)
+
+Package Locator: npm+mdast-util-to-markdown$2.2.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast utility to serialize markdown
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-to-markdown#readme
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > remark-gfm > remark-stringify > mdast-util-to-markdown
+
+--------------------------------------------------------------------------------
+Package Title: mdast-util-to-string (4.0.0)
+
+Package Locator: npm+mdast-util-to-string$4.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+mdast utility to get the plain text content of a node
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/mdast-util-to-string#readme
+Package Download URL: https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > mdast-util-to-string > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > mdast-util-to-string > remark-gfm > remark-stringify > mdast-util-to-markdown > mdast-util-to-string
+
+--------------------------------------------------------------------------------
+Package Title: micromark (4.0.3)
+
+Package Locator: npm+micromark$4.0.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+small commonmark compliant markdown parser with positional info and concrete tokens
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark/-/micromark-4.0.3.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > remark-gfm > remark-parse > mdast-util-from-markdown > micromark
+
+--------------------------------------------------------------------------------
+Package Title: micromark-core-commonmark (2.0.4)
+
+Package Locator: npm+micromark-core-commonmark$2.0.4
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+The CommonMark markdown constructs
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark
+
+--------------------------------------------------------------------------------
+Package Title: micromark-extension-gfm (3.0.0)
+
+Package Locator: npm+micromark-extension-gfm$3.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark extension to support GFM (GitHub Flavored Markdown)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark-extension-gfm#readme
+Package Download URL: https://registry.npmjs.org/micromark-extension-gfm/-/micromark-extension-gfm-3.0.0.tgz
+Dependency Path: remark-gfm > micromark-extension-gfm
+
+--------------------------------------------------------------------------------
+Package Title: micromark-extension-gfm-autolink-literal (2.1.0)
+
+Package Locator: npm+micromark-extension-gfm-autolink-literal$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark extension to support GFM autolink literals
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark-extension-gfm-autolink-literal#readme
+Package Download URL: https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-2.1.0.tgz
+Dependency Path: remark-gfm > micromark-extension-gfm > micromark-extension-gfm-autolink-literal
+
+--------------------------------------------------------------------------------
+Package Title: micromark-extension-gfm-footnote (2.1.0)
+
+Package Locator: npm+micromark-extension-gfm-footnote$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark extension to support GFM footnotes
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2021 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2021 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark-extension-gfm-footnote#readme
+Package Download URL: https://registry.npmjs.org/micromark-extension-gfm-footnote/-/micromark-extension-gfm-footnote-2.1.0.tgz
+Dependency Path: remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote
+
+--------------------------------------------------------------------------------
+Package Title: micromark-extension-gfm-strikethrough (2.1.0)
+
+Package Locator: npm+micromark-extension-gfm-strikethrough$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark extension to support GFM strikethrough
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark-extension-gfm-strikethrough#readme
+Package Download URL: https://registry.npmjs.org/micromark-extension-gfm-strikethrough/-/micromark-extension-gfm-strikethrough-2.1.0.tgz
+Dependency Path: remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough
+
+--------------------------------------------------------------------------------
+Package Title: micromark-extension-gfm-table (2.1.2)
+
+Package Locator: npm+micromark-extension-gfm-table$2.1.2
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark extension to support GFM tables
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark-extension-gfm-table#readme
+Package Download URL: https://registry.npmjs.org/micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.2.tgz
+Dependency Path: remark-gfm > micromark-extension-gfm > micromark-extension-gfm-table
+
+--------------------------------------------------------------------------------
+Package Title: micromark-extension-gfm-tagfilter (2.0.0)
+
+Package Locator: npm+micromark-extension-gfm-tagfilter$2.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark extension to support GFM tagfilter
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark-extension-gfm-tagfilter#readme
+Package Download URL: https://registry.npmjs.org/micromark-extension-gfm-tagfilter/-/micromark-extension-gfm-tagfilter-2.0.0.tgz
+Dependency Path: remark-gfm > micromark-extension-gfm > micromark-extension-gfm-tagfilter
+
+--------------------------------------------------------------------------------
+Package Title: micromark-extension-gfm-task-list-item (2.1.0)
+
+Package Locator: npm+micromark-extension-gfm-task-list-item$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark extension to support GFM task list items
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark-extension-gfm-task-list-item#readme
+Package Download URL: https://registry.npmjs.org/micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-2.1.0.tgz
+Dependency Path: remark-gfm > micromark-extension-gfm > micromark-extension-gfm-task-list-item
+
+--------------------------------------------------------------------------------
+Package Title: micromark-factory-destination (2.0.1)
+
+Package Locator: npm+micromark-factory-destination$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark factory to parse destinations (found in resources, definitions)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-factory-destination > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination
+
+--------------------------------------------------------------------------------
+Package Title: micromark-factory-label (2.0.1)
+
+Package Locator: npm+micromark-factory-label$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark factory to parse labels (found in media, definitions)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-factory-label > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label
+
+--------------------------------------------------------------------------------
+Package Title: micromark-factory-space (2.1.0)
+
+Package Locator: npm+micromark-factory-space$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark factory to parse markdown space (found in lots of places)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-space > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-title > micromark-factory-space > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > micromark-factory-space > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-factory-space > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > micromark-factory-space > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > micromark-factory-space > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-factory-whitespace > micromark-factory-space > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-factory-space > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-table > micromark-factory-space > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-task-list-item > micromark-factory-space
+
+--------------------------------------------------------------------------------
+Package Title: micromark-factory-title (2.0.1)
+
+Package Locator: npm+micromark-factory-title$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark factory to parse markdown titles (found in resources, definitions)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-title > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-title > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-title > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-title > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-title > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-factory-title > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-title
+
+--------------------------------------------------------------------------------
+Package Title: micromark-factory-whitespace (2.0.1)
+
+Package Locator: npm+micromark-factory-whitespace$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark factory to parse markdown whitespace (found in lots of places)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-factory-whitespace > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-whitespace
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-character (2.1.1)
+
+Package Locator: npm+micromark-util-character$2.1.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to handle character codes
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination > micromark-util-character > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label > micromark-util-character > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-character > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-character > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > micromark-util-character > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > micromark-util-character > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-autolink-literal > micromark-util-character > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-util-character > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-table > micromark-util-character > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-task-list-item > micromark-util-character
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-chunked (2.0.1)
+
+Package Locator: npm+micromark-util-chunked$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to splice and push with giant arrays
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-chunked > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > micromark-util-chunked > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-chunked > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-combine-extensions > micromark-util-chunked > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-subtokenize > micromark-util-chunked > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > micromark-util-chunked > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > micromark-util-chunked > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > micromark-util-chunked > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-util-subtokenize > micromark-util-chunked > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough > micromark-util-chunked
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-classify-character (2.0.1)
+
+Package Locator: npm+micromark-util-classify-character$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to classify whether a character is whitespace or punctuation
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-classify-character > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-classify-character > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > micromark-util-classify-character > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-classify-character > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-classify-character > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-classify-character > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > micromark-util-classify-character > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-util-classify-character > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough > micromark-util-classify-character > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-classify-character
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-combine-extensions (2.0.1)
+
+Package Locator: npm+micromark-util-combine-extensions$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to combine syntax or html extensions
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-combine-extensions > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-util-combine-extensions > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-util-combine-extensions > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-util-combine-extensions > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-util-combine-extensions > remark-gfm > micromark-extension-gfm > micromark-util-combine-extensions > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-util-combine-extensions
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-decode-numeric-character-reference (2.0.2)
+
+Package Locator: npm+micromark-util-decode-numeric-character-reference$2.0.2
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to decode numeric character references
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference > remark-gfm > remark-stringify > mdast-util-to-markdown > micromark-util-decode-string > micromark-util-decode-numeric-character-reference
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-decode-string (2.0.1)
+
+Package Locator: npm+micromark-util-decode-string$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to decode markdown strings
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > micromark-util-decode-string > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > micromark-util-decode-string > remark-gfm > remark-stringify > mdast-util-to-markdown > micromark-util-decode-string
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-edit-map (1.0.0)
+
+Package Locator: npm+micromark-util-edit-map$1.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to batch changes to lists of events
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-edit-map > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-edit-map > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-edit-map > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-util-edit-map > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-edit-map > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-util-edit-map > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-edit-map > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-edit-map > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-util-edit-map > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-edit-map
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-encode (2.0.1)
+
+Package Locator: npm+micromark-util-encode$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to encode dangerous html characters
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-encode > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > micromark-util-encode > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-util-encode > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > micromark-util-encode > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > micromark-util-encode > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > micromark-util-encode > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > micromark-util-encode > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-autolink-literal > micromark-util-sanitize-uri > micromark-util-encode > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-util-sanitize-uri > micromark-util-encode > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > micromark-util-encode
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-html-tag-name (2.0.1)
+
+Package Locator: npm+micromark-util-html-tag-name$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility with list of html tag names
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-html-tag-name > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-html-tag-name > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > micromark-util-html-tag-name > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-html-tag-name > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > micromark-util-html-tag-name > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-html-tag-name > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-html-tag-name > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > micromark-util-html-tag-name > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-util-html-tag-name > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-html-tag-name
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-normalize-identifier (2.0.1)
+
+Package Locator: npm+micromark-util-normalize-identifier$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility normalize identifiers (as found in references, definitions)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-normalize-identifier > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-normalize-identifier > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-normalize-identifier > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-normalize-identifier > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > micromark-util-normalize-identifier > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-normalize-identifier > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-normalize-identifier > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-normalize-identifier > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-util-normalize-identifier > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-util-normalize-identifier
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-resolve-all (2.0.1)
+
+Package Locator: npm+micromark-util-resolve-all$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to resolve subtokens
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-resolve-all > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-resolve-all > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-resolve-all > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-util-resolve-all > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-resolve-all > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-resolve-all > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-resolve-all > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-util-resolve-all > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough > micromark-util-resolve-all > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-resolve-all
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-sanitize-uri (2.0.1)
+
+Package Locator: npm+micromark-util-sanitize-uri$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to sanitize urls
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-autolink-literal > micromark-util-sanitize-uri > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-util-sanitize-uri > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-util-sanitize-uri
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-subtokenize (2.1.0)
+
+Package Locator: npm+micromark-util-subtokenize$2.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility to tokenize subtokens
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-subtokenize > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > micromark-util-subtokenize > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > micromark-util-subtokenize > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-core-commonmark > micromark-util-subtokenize > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-subtokenize
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-symbol (2.0.1)
+
+Package Locator: npm+micromark-util-symbol$2.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility with symbols
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Package Download URL: https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-destination > micromark-util-symbol > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-factory-label > micromark-util-symbol > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-symbol > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-symbol > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-symbol > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-autolink-literal > micromark-util-symbol > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-util-symbol > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough > micromark-util-symbol > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-table > micromark-util-symbol > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-task-list-item > micromark-util-symbol
+
+--------------------------------------------------------------------------------
+Package Title: micromark-util-types (2.0.3)
+
+Package Locator: npm+micromark-util-types$2.0.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+micromark utility with a couple of typescript types
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/micromark/micromark/tree/main#readme
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-core-commonmark > micromark-util-types > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > micromark-util-types > remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark-util-types > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-autolink-literal > micromark-util-types > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-footnote > micromark-util-types > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-strikethrough > micromark-util-types > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-table > micromark-util-types > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-tagfilter > micromark-util-types > remark-gfm > micromark-extension-gfm > micromark-extension-gfm-task-list-item > micromark-util-types > remark-gfm > micromark-extension-gfm > micromark-util-types
+
+--------------------------------------------------------------------------------
+Package Title: ms (2.1.3)
+
+Package Locator: npm+ms$2.1.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Tiny millisecond conversion utility
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license.md
+  - Copyright (c) 2020 Vercel, Inc.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2020 Vercel, Inc.
+
+* Package Info *
+
+Authors: allenhai03@gmail.com, ana.trajkovska2015@gmail.com, artzbitz@gmail.com, atcastle@gmail.com, belen@vercel.com, chris@leishman.org, ds303077135@gmail.com, franco@basement.studio, g.cobben@gmail.com, gbmonaco@google.com, guybedford@gmail.com, hank@vercel.com, hello@evilrabb.it, houssein.djirdeh@gmail.com, igor@klopov.com, iyatomi@gmail.com, jan.krems@gmail.com, janicklasralph036@gmail.com, jared@palmer.net, jason@developit.ca, javier.velasco86@gmail.com, jj@jjsweb.site, joecohenr@gmail.com, josefrancisco.verdu@gmail.com, juancampa@gmail.com, lrobinson2011@gmail.com, lsimon@commoner.com, luc.leray@gmail.com, luisito453@gmail.com, mail@connordav.is, mail@msweeneydev.com, mark.glagola@gmail.com, matheus.frndes@gmail.com, mindrun@icloud.com, mrfix84@gmail.com, naoyuki.kanezawa@gmail.com, nathan@tootallnate.net, nazareno@basement.studio, npm@keanulee.com, paulogdemitri@gmail.com, prateek89born@gmail.com, pvco.coursey@gmail.com, rabautse@gmail.com, ragojosefrancisco@gmail.com, rauchg@gmail.com, samko9522@gmail.com, shu@chibicode.com, shubhie@gmail.com, skllcrn@zeit.co, steven@ceriously.com, team@zeit.co, thecodetheory@gmail.com, tim@timneutkens.nl, timer150@gmail.com, williamli@bbi.io
+Package Manager: NPM
+Project URL: https://github.com/vercel/ms#readme
+Package Download URL: https://registry.npmjs.org/ms/-/ms-2.1.3.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > micromark > debug > ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > micromark > debug > ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > micromark > debug > ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > micromark > debug > ms > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > micromark > debug > ms > remark-gfm > remark-parse > mdast-util-from-markdown > micromark > debug > ms
+
+--------------------------------------------------------------------------------
+Package Title: nemoguardrails (0.25.0)
+
+Package Locator: pip+nemoguardrails$0.25.0
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.
+
+* Declared Licenses *
+Apache-2.0
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE-Apache-2.0.txt
+- LICENSE.md
+- nemoguardrails/__init__.py
+- nemoguardrails/__main__.py
+- nemoguardrails/_compat/__init__.py
+- nemoguardrails/_compat/langchain_kwargs.py
+- nemoguardrails/actions_server/__init__.py
+- nemoguardrails/actions_server/actions_server.py
+- nemoguardrails/actions/__init__.py
+- nemoguardrails/actions/action_dispatcher.py
+- nemoguardrails/actions/actions.py
+- nemoguardrails/actions/core.py
+- nemoguardrails/actions/llm_judge.py
+- nemoguardrails/actions/llm/__init__.py
+- nemoguardrails/actions/llm/generation.py
+- nemoguardrails/actions/llm/utils.py
+- nemoguardrails/actions/math.py
+- nemoguardrails/actions/rail_outcome.py
+- nemoguardrails/actions/retrieve_relevant_chunks.py
+- nemoguardrails/actions/v2_x/__init__.py
+- nemoguardrails/actions/v2_x/generation.py
+- nemoguardrails/actions/validation/__init__.py
+- nemoguardrails/actions/validation/base.py
+- nemoguardrails/actions/validation/filter_secrets.py
+- nemoguardrails/base_guardrails.py
+- nemoguardrails/cli/__init__.py
+- nemoguardrails/cli/chat.py
+- nemoguardrails/cli/debugger.py
+- nemoguardrails/cli/migration.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/cli/providers.py
+- nemoguardrails/colang/__init__.py
+- nemoguardrails/colang/runtime.py
+- nemoguardrails/colang/v1_0/__init__.py
+- nemoguardrails/colang/v1_0/lang/__init__.py
+- nemoguardrails/colang/v1_0/lang/colang_parser.py
+- nemoguardrails/colang/v1_0/lang/comd_parser.py
+- nemoguardrails/colang/v1_0/lang/coyml_parser.py
+- nemoguardrails/colang/v1_0/lang/parser.py
+- nemoguardrails/colang/v1_0/lang/utils.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/colang/v1_0/runtime/__init__.py
+- nemoguardrails/colang/v1_0/runtime/eval.py
+- nemoguardrails/colang/v1_0/runtime/flows.py
+- nemoguardrails/colang/v1_0/runtime/runtime.py
+- nemoguardrails/colang/v1_0/runtime/sliding.py
+- nemoguardrails/colang/v1_0/runtime/utils.py
+- nemoguardrails/colang/v2_x/__init__.py
+- nemoguardrails/colang/v2_x/lang/__init__.py
+- nemoguardrails/colang/v2_x/lang/colang_ast.py
+- nemoguardrails/colang/v2_x/lang/expansion.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/colang/v2_x/lang/grammar/__init__.py
+- nemoguardrails/colang/v2_x/lang/grammar/load.py
+- nemoguardrails/colang/v2_x/lang/parser.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/colang/v2_x/lang/transformer.py
+- nemoguardrails/colang/v2_x/lang/utils.py
+- nemoguardrails/colang/v2_x/runtime/__init__.py
+- nemoguardrails/colang/v2_x/runtime/errors.py
+- nemoguardrails/colang/v2_x/runtime/eval.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/colang/v2_x/runtime/flows.py
+- nemoguardrails/colang/v2_x/runtime/runtime.py
+- nemoguardrails/colang/v2_x/runtime/serialization.py
+- nemoguardrails/colang/v2_x/runtime/statemachine.py
+- nemoguardrails/colang/v2_x/runtime/system_functions.py
+- nemoguardrails/colang/v2_x/runtime/utils.py
+- nemoguardrails/context.py
+- nemoguardrails/deprecation.py
+- nemoguardrails/embeddings/__init__.py
+- nemoguardrails/embeddings/basic.py
+- nemoguardrails/embeddings/cache.py
+- nemoguardrails/embeddings/index.py
+- nemoguardrails/embeddings/providers/__init__.py
+- nemoguardrails/embeddings/providers/azureopenai.py
+- nemoguardrails/embeddings/providers/base.py
+- nemoguardrails/embeddings/providers/cohere.py
+- nemoguardrails/embeddings/providers/fastembed.py
+- nemoguardrails/embeddings/providers/google.py
+- nemoguardrails/embeddings/providers/nim.py
+- nemoguardrails/embeddings/providers/openai.py
+- nemoguardrails/embeddings/providers/registry.py
+- nemoguardrails/embeddings/providers/sentence_transformers.py
+- nemoguardrails/eval/__init__.py
+- nemoguardrails/eval/check.py
+- nemoguardrails/eval/cli.py
+- nemoguardrails/eval/eval.py
+- nemoguardrails/eval/models.py
+- nemoguardrails/eval/ui/__init__.py
+- nemoguardrails/eval/ui/chart_utils.py
+- nemoguardrails/eval/ui/common.py
+- nemoguardrails/eval/ui/pages/0_Config.py
+- nemoguardrails/eval/ui/pages/1_Review.py
+- nemoguardrails/eval/ui/pages/2_Summary - Short.py
+- nemoguardrails/eval/ui/pages/3_Summary - Detailed.py
+- nemoguardrails/eval/ui/README.py
+- nemoguardrails/eval/ui/streamlit_utils.py
+- nemoguardrails/eval/ui/utils.py
+- nemoguardrails/eval/utils.py
+- nemoguardrails/evaluate/__init__.py
+- nemoguardrails/evaluate/cli/__init__.py
+- nemoguardrails/evaluate/cli/evaluate.py
+- nemoguardrails/evaluate/cli/simplify_formatter.py
+- nemoguardrails/evaluate/data/factchecking/__init__.py
+- nemoguardrails/evaluate/data/factchecking/process_msmarco_data.py
+- nemoguardrails/evaluate/data/hallucination/__init__.py
+- nemoguardrails/evaluate/data/moderation/__init__.py
+- nemoguardrails/evaluate/data/moderation/process_anthropic_dataset.py
+- nemoguardrails/evaluate/data/topical/__init__.py
+- nemoguardrails/evaluate/data/topical/create_colang_intent_file.py
+- nemoguardrails/evaluate/data/topical/dataset_tools.py
+- nemoguardrails/evaluate/evaluate_factcheck.py
+- nemoguardrails/evaluate/evaluate_hallucination.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/evaluate/evaluate_moderation.py
+- nemoguardrails/evaluate/evaluate_topical.py
+- nemoguardrails/evaluate/utils.py
+- nemoguardrails/exceptions.py
+- nemoguardrails/guardrails/__init__.py
+- nemoguardrails/guardrails/_http.py
+- nemoguardrails/guardrails/_lifecycle.py
+- nemoguardrails/guardrails/actions/tool_call_action.py
+- nemoguardrails/guardrails/actions/tool_result_action.py
+- nemoguardrails/guardrails/async_work_queue.py
+- nemoguardrails/guardrails/base_engine.py
+- nemoguardrails/guardrails/compiled_rail.py
+- nemoguardrails/guardrails/engine_registry.py
+- nemoguardrails/guardrails/guardrails_types.py
+- nemoguardrails/guardrails/guardrails.py
+- nemoguardrails/guardrails/iorails.py
+- nemoguardrails/guardrails/model_engine.py
+- nemoguardrails/guardrails/rail_guard.py
+- nemoguardrails/guardrails/rails_manager.py
+- nemoguardrails/guardrails/telemetry.py
+- nemoguardrails/guardrails/tool_rail_action.py
+- nemoguardrails/guardrails/tool_schema.py
+- nemoguardrails/http/__init__.py
+- nemoguardrails/http/_url.py
+- nemoguardrails/http/client.py
+- nemoguardrails/http/composition.py
+- nemoguardrails/http/errors.py
+- nemoguardrails/http/instrumented.py
+- nemoguardrails/http/request.py
+- nemoguardrails/http/retry.py
+- nemoguardrails/http/runtime.py
+- nemoguardrails/http/telemetry.py
+- nemoguardrails/http/transport.py
+- nemoguardrails/http/types.py
+- nemoguardrails/imports.py
+- nemoguardrails/integrations/__init__.py
+- nemoguardrails/integrations/langchain/__init__.py
+- nemoguardrails/integrations/langchain/actions/__init__.py
+- nemoguardrails/integrations/langchain/actions/actions.py
+- nemoguardrails/integrations/langchain/actions/safetools.py
+- nemoguardrails/integrations/langchain/exceptions.py
+- nemoguardrails/integrations/langchain/helpers.py
+- nemoguardrails/integrations/langchain/langchain_initializer.py
+- nemoguardrails/integrations/langchain/llm_adapter.py
+- nemoguardrails/integrations/langchain/message_utils.py
+- nemoguardrails/integrations/langchain/middleware.py
+- nemoguardrails/integrations/langchain/providers/__init__.py
+- nemoguardrails/integrations/langchain/providers/huggingface/__init__.py
+- nemoguardrails/integrations/langchain/providers/huggingface/pipeline.py
+- nemoguardrails/integrations/langchain/providers/huggingface/streamers.py
+- nemoguardrails/integrations/langchain/providers/providers.py
+- nemoguardrails/integrations/langchain/providers/trtllm/__init__.py
+- nemoguardrails/integrations/langchain/providers/trtllm/client.py
+- nemoguardrails/integrations/langchain/providers/trtllm/llm.py
+- nemoguardrails/integrations/langchain/runnable_rails.py
+- nemoguardrails/integrations/langchain/utils.py
+- nemoguardrails/kb/__init__.py
+- nemoguardrails/kb/kb.py
+- nemoguardrails/kb/utils.py
+- nemoguardrails/library/__init__.py
+- nemoguardrails/library/activefence/__init__.py
+- nemoguardrails/library/activefence/actions.py
+- nemoguardrails/library/activefence/rail.py
+- nemoguardrails/library/ai_defense/__init__.py
+- nemoguardrails/library/ai_defense/actions.py
+- nemoguardrails/library/ai_defense/rail_config.py
+- nemoguardrails/library/ai_defense/rail.py
+- nemoguardrails/library/attention/actions.py
+- nemoguardrails/library/autoalign/__init__.py
+- nemoguardrails/library/autoalign/actions.py
+- nemoguardrails/library/autoalign/rail_config.py
+- nemoguardrails/library/autoalign/rail.py
+- nemoguardrails/library/cel/__init__.py
+- nemoguardrails/library/cel/actions.py
+- nemoguardrails/library/cel/rail_config.py
+- nemoguardrails/library/cel/rail.py
+- nemoguardrails/library/clavata/__init__.py
+- nemoguardrails/library/clavata/actions.py
+- nemoguardrails/library/clavata/errs.py
+- nemoguardrails/library/clavata/rail_config.py
+- nemoguardrails/library/clavata/rail.py
+- nemoguardrails/library/clavata/request.py
+- nemoguardrails/library/cleanlab/__init__.py
+- nemoguardrails/library/cleanlab/actions.py
+- nemoguardrails/library/cleanlab/rail.py
+- nemoguardrails/library/content_safety/__init__.py
+- nemoguardrails/library/content_safety/actions.py
+- nemoguardrails/library/content_safety/rail_config.py
+- nemoguardrails/library/content_safety/rail.py
+- nemoguardrails/library/context_bloat_detection/__init__.py
+- nemoguardrails/library/context_bloat_detection/actions.py
+- nemoguardrails/library/context_bloat_detection/rail_config.py
+- nemoguardrails/library/context_bloat_detection/rail.py
+- nemoguardrails/library/crowdstrike_aidr/__init__.py
+- nemoguardrails/library/crowdstrike_aidr/actions.py
+- nemoguardrails/library/crowdstrike_aidr/rail_config.py
+- nemoguardrails/library/crowdstrike_aidr/rail.py
+- nemoguardrails/library/f5/__init__.py
+- nemoguardrails/library/f5/actions.py
+- nemoguardrails/library/f5/rail_config.py
+- nemoguardrails/library/f5/rail.py
+- nemoguardrails/library/factchecking/__init__.py
+- nemoguardrails/library/factchecking/align_score/__init__.py
+- nemoguardrails/library/factchecking/align_score/actions.py
+- nemoguardrails/library/factchecking/align_score/rail.py
+- nemoguardrails/library/factchecking/align_score/request.py
+- nemoguardrails/library/factchecking/align_score/server.py
+- nemoguardrails/library/factchecking/rail_config.py
+- nemoguardrails/library/factchecking/rail.py
+- nemoguardrails/library/fiddler/__init__.py
+- nemoguardrails/library/fiddler/actions.py
+- nemoguardrails/library/fiddler/rail_config.py
+- nemoguardrails/library/fiddler/rail.py
+- nemoguardrails/library/gcp_moderate_text/__init__.py
+- nemoguardrails/library/gcp_moderate_text/actions.py
+- nemoguardrails/library/gcp_moderate_text/rail.py
+- nemoguardrails/library/gliner/__init__.py
+- nemoguardrails/library/gliner/actions.py
+- nemoguardrails/library/gliner/models.py
+- nemoguardrails/library/gliner/rail_config.py
+- nemoguardrails/library/gliner/rail.py
+- nemoguardrails/library/gliner/request.py
+- nemoguardrails/library/guardrails_ai/__init__.py
+- nemoguardrails/library/guardrails_ai/actions.py
+- nemoguardrails/library/guardrails_ai/errors.py
+- nemoguardrails/library/guardrails_ai/rail_config.py
+- nemoguardrails/library/guardrails_ai/rail.py
+- nemoguardrails/library/guardrails_ai/registry.py
+- nemoguardrails/library/hallucination/__init__.py
+- nemoguardrails/library/hallucination/actions.py
+- nemoguardrails/library/hallucination/rail.py
+- nemoguardrails/library/hf_classifier/__init__.py
+- nemoguardrails/library/hf_classifier/actions.py
+- nemoguardrails/library/hf_classifier/backends.py
+- nemoguardrails/library/hf_classifier/chunking.py
+- nemoguardrails/library/hf_classifier/compatibility.py
+- nemoguardrails/library/hf_classifier/rail_config.py
+- nemoguardrails/library/hf_classifier/rail.py
+- nemoguardrails/library/injection_detection/__init__.py
+- nemoguardrails/library/injection_detection/actions.py
+- nemoguardrails/library/injection_detection/rail_config.py
+- nemoguardrails/library/injection_detection/rail.py
+- nemoguardrails/library/injection_detection/yara_config.py
+- nemoguardrails/library/jailbreak_detection/__init__.py
+- nemoguardrails/library/jailbreak_detection/actions.py
+- nemoguardrails/library/jailbreak_detection/errors.py
+- nemoguardrails/library/jailbreak_detection/heuristics/__init__.py
+- nemoguardrails/library/jailbreak_detection/heuristics/checks.py
+- nemoguardrails/library/jailbreak_detection/model_based/__init__.py
+- nemoguardrails/library/jailbreak_detection/model_based/checks.py
+- nemoguardrails/library/jailbreak_detection/model_based/errors.py
+- nemoguardrails/library/jailbreak_detection/model_based/input_length.py
+- nemoguardrails/library/jailbreak_detection/model_based/models.py
+- nemoguardrails/library/jailbreak_detection/model_based/tokenizer/LICENSE.txt
+- nemoguardrails/library/jailbreak_detection/rail_config.py
+- nemoguardrails/library/jailbreak_detection/rail.py
+- nemoguardrails/library/jailbreak_detection/request.py
+- nemoguardrails/library/jailbreak_detection/server.py
+- nemoguardrails/library/language_detector/__init__.py
+- nemoguardrails/library/language_detector/actions.py
+- nemoguardrails/library/language_detector/rail_config.py
+- nemoguardrails/library/language_detector/rail.py
+- nemoguardrails/library/llama_guard/__init__.py
+- nemoguardrails/library/llama_guard/actions.py
+- nemoguardrails/library/llama_guard/rail.py
+- nemoguardrails/library/pangea/__init__.py
+- nemoguardrails/library/pangea/actions.py
+- nemoguardrails/library/pangea/rail_config.py
+- nemoguardrails/library/pangea/rail.py
+- nemoguardrails/library/patronusai/__init__.py
+- nemoguardrails/library/patronusai/actions.py
+- nemoguardrails/library/patronusai/rail_config.py
+- nemoguardrails/library/patronusai/rail.py
+- nemoguardrails/library/policyai/__init__.py
+- nemoguardrails/library/policyai/actions.py
+- nemoguardrails/library/policyai/rail.py
+- nemoguardrails/library/polygraf/__init__.py
+- nemoguardrails/library/polygraf/actions.py
+- nemoguardrails/library/polygraf/rail_config.py
+- nemoguardrails/library/polygraf/rail.py
+- nemoguardrails/library/polygraf/request.py
+- nemoguardrails/library/privateai/__init__.py
+- nemoguardrails/library/privateai/actions.py
+- nemoguardrails/library/privateai/rail_config.py
+- nemoguardrails/library/privateai/rail.py
+- nemoguardrails/library/privateai/request.py
+- nemoguardrails/library/prompt_security/__init__.py
+- nemoguardrails/library/prompt_security/actions.py
+- nemoguardrails/library/prompt_security/rail.py
+- nemoguardrails/library/regex/__init__.py
+- nemoguardrails/library/regex/actions.py
+- nemoguardrails/library/regex/rail_config.py
+- nemoguardrails/library/regex/rail.py
+- nemoguardrails/library/self_check/__init__.py
+- nemoguardrails/library/self_check/facts/__init__.py
+- nemoguardrails/library/self_check/facts/actions.py
+- nemoguardrails/library/self_check/facts/rail.py
+- nemoguardrails/library/self_check/input_check/__init__.py
+- nemoguardrails/library/self_check/input_check/actions.py
+- nemoguardrails/library/self_check/input_check/rail.py
+- nemoguardrails/library/self_check/output_check/__init__.py
+- nemoguardrails/library/self_check/output_check/actions.py
+- nemoguardrails/library/self_check/output_check/rail.py
+- nemoguardrails/library/self_check/utils.py
+- nemoguardrails/library/sensitive_data_detection/__init__.py
+- nemoguardrails/library/sensitive_data_detection/actions.py
+- nemoguardrails/library/sensitive_data_detection/rail_config.py
+- nemoguardrails/library/sensitive_data_detection/rail.py
+- nemoguardrails/library/tool_safety_check/__init__.py
+- nemoguardrails/library/tool_safety_check/actions.py
+- nemoguardrails/library/tool_safety_check/rail.py
+- nemoguardrails/library/topic_safety/__init__.py
+- nemoguardrails/library/topic_safety/actions.py
+- nemoguardrails/library/topic_safety/rail.py
+- nemoguardrails/library/trend_micro/__init__.py
+- nemoguardrails/library/trend_micro/actions.py
+- nemoguardrails/library/trend_micro/rail_config.py
+- nemoguardrails/library/trend_micro/rail.py
+- nemoguardrails/library/utils/__init__.py
+- nemoguardrails/library/utils/actions.py
+- nemoguardrails/library/utils/language_detection.py
+- nemoguardrails/library/zscaler_aiguard/__init__.py
+- nemoguardrails/library/zscaler_aiguard/actions.py
+- nemoguardrails/library/zscaler_aiguard/rail.py
+- nemoguardrails/llm/__init__.py
+- nemoguardrails/llm/cache/__init__.py
+- nemoguardrails/llm/cache/interface.py
+- nemoguardrails/llm/cache/lfu.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/llm/cache/utils.py
+- nemoguardrails/llm/call.py
+- nemoguardrails/llm/clients/__init__.py
+- nemoguardrails/llm/clients/_errors.py
+- nemoguardrails/llm/clients/_sse.py
+- nemoguardrails/llm/clients/base.py
+- nemoguardrails/llm/clients/constants.py
+- nemoguardrails/llm/clients/openai_compatible.py
+- nemoguardrails/llm/completion_parsing.py
+- nemoguardrails/llm/constants.py
+- nemoguardrails/llm/filters.py
+- nemoguardrails/llm/frameworks/__init__.py
+- nemoguardrails/llm/frameworks/default.py
+- nemoguardrails/llm/frameworks/registry.py
+- nemoguardrails/llm/helpers.py
+- nemoguardrails/llm/models/initializer.py
+- nemoguardrails/llm/models/instrumented.py
+- nemoguardrails/llm/models/openai_chat.py
+- nemoguardrails/llm/openai_reasoning.py
+- nemoguardrails/llm/output_parsers.py
+- nemoguardrails/llm/prompts.py
+- nemoguardrails/llm/providers/__init__.py
+- nemoguardrails/llm/providers/huggingface/__init__.py
+- nemoguardrails/llm/providers/trtllm/__init__.py
+- nemoguardrails/llm/taskmanager.py
+- nemoguardrails/llm/telemetry.py
+  - Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/llm/types.py
+- nemoguardrails/logging/__init__.py
+- nemoguardrails/logging/explain.py
+- nemoguardrails/logging/llm_tracker.py
+- nemoguardrails/logging/processing_log.py
+- nemoguardrails/logging/simplify_formatter.py
+- nemoguardrails/logging/stats.py
+- nemoguardrails/logging/verbose.py
+- nemoguardrails/manifests/__init__.py
+- nemoguardrails/manifests/catalog.py
+- nemoguardrails/manifests/config_schema.py
+- nemoguardrails/manifests/manifest.py
+- nemoguardrails/manifests/registry.py
+- nemoguardrails/manifests/surface_reference.py
+- nemoguardrails/patch_asyncio.py
+- nemoguardrails/rails/__init__.py
+- nemoguardrails/rails/llm/__init__.py
+- nemoguardrails/rails/llm/buffer.py
+- nemoguardrails/rails/llm/config.py
+- nemoguardrails/rails/llm/llmrails.py
+- nemoguardrails/rails/llm/options.py
+- nemoguardrails/rails/llm/rails_config_fields.py
+- nemoguardrails/rails/llm/utils.py
+- nemoguardrails/registry.py
+- nemoguardrails/server/__init__.py
+- nemoguardrails/server/api.py
+- nemoguardrails/server/app.py
+- nemoguardrails/server/datastore/__init__.py
+- nemoguardrails/server/datastore/datastore.py
+- nemoguardrails/server/datastore/memory_store.py
+- nemoguardrails/server/datastore/redis_store.py
+- nemoguardrails/server/exception_handlers.py
+- nemoguardrails/server/experimental/__init__.py
+- nemoguardrails/server/experimental/__main__.py
+- nemoguardrails/server/experimental/_application_manifest.py
+- nemoguardrails/server/experimental/_application.py
+- nemoguardrails/server/experimental/_buffered_kernel.py
+- nemoguardrails/server/experimental/_configuration_error.py
+- nemoguardrails/server/experimental/_configuration.py
+- nemoguardrails/server/experimental/_content_checker.py
+- nemoguardrails/server/experimental/_guarded_operation.py
+- nemoguardrails/server/experimental/_guarded_proxy.py
+- nemoguardrails/server/experimental/_guarded_stream.py
+  - Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/server/experimental/_http_kernel.py
+- nemoguardrails/server/experimental/_http_paths.py
+  - Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/server/experimental/_httpx_response.py
+- nemoguardrails/server/experimental/_json_payload.py
+- nemoguardrails/server/experimental/_provider_routes.py
+- nemoguardrails/server/experimental/_provider_transport.py
+- nemoguardrails/server/experimental/_runtime.py
+- nemoguardrails/server/experimental/_stream_cleanup.py
+- nemoguardrails/server/experimental/_streaming_http.py
+- nemoguardrails/server/experimental/application.py
+- nemoguardrails/server/experimental/cli.py
+- nemoguardrails/server/experimental/examples/model_routing_transport.py
+- nemoguardrails/server/experimental/provider/__init__.py
+- nemoguardrails/server/experimental/provider/contract_export.py
+- nemoguardrails/server/experimental/provider/endpoint.py
+- nemoguardrails/server/experimental/provider/errors.py
+- nemoguardrails/server/experimental/provider/integration.py
+- nemoguardrails/server/experimental/provider/payload.py
+- nemoguardrails/server/experimental/provider/projection_policy.py
+- nemoguardrails/server/experimental/provider/sse.py
+- nemoguardrails/server/experimental/provider/stream_classifier.py
+- nemoguardrails/server/experimental/provider/stream_policy.py
+- nemoguardrails/server/experimental/provider/stream.py
+- nemoguardrails/server/experimental/provider/transport.py
+- nemoguardrails/server/experimental/provider/types.py
+- nemoguardrails/server/experimental/providers/__init__.py
+- nemoguardrails/server/experimental/providers/openai/__init__.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/__init__.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/endpoint.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/request_binding.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/request_projection.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/response_binding.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/response_projection.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/stream_classifier.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/stream_hooks.py
+- nemoguardrails/server/experimental/providers/openai/chat_completions/stream_projection.py
+- nemoguardrails/server/experimental/providers/openai/dialects/__init__.py
+- nemoguardrails/server/experimental/providers/openai/dialects/litellm/__init__.py
+- nemoguardrails/server/experimental/providers/openai/dialects/litellm/chat_completions.py
+- nemoguardrails/server/experimental/providers/openai/dialects/litellm/responses.py
+- nemoguardrails/server/experimental/providers/openai/dialects/litellm/stream.py
+- nemoguardrails/server/experimental/providers/openai/errors.py
+- nemoguardrails/server/experimental/providers/openai/integration.py
+- nemoguardrails/server/experimental/providers/openai/responses/__init__.py
+- nemoguardrails/server/experimental/providers/openai/responses/endpoint.py
+- nemoguardrails/server/experimental/providers/openai/responses/request_binding.py
+- nemoguardrails/server/experimental/providers/openai/responses/request_projection.py
+- nemoguardrails/server/experimental/providers/openai/responses/response_binding.py
+- nemoguardrails/server/experimental/providers/openai/responses/response_projection.py
+- nemoguardrails/server/experimental/providers/openai/responses/stream_classifier.py
+- nemoguardrails/server/experimental/providers/openai/responses/stream_hooks.py
+- nemoguardrails/server/experimental/providers/openai/responses/stream_projection.py
+- nemoguardrails/server/experimental/providers/openai/source.py
+- nemoguardrails/server/experimental/rails/__init__.py
+- nemoguardrails/server/experimental/rails/_adapter.py
+- nemoguardrails/server/experimental/rails/_repository.py
+- nemoguardrails/server/experimental/rails/config.py
+- nemoguardrails/server/experimental/routers/__init__.py
+- nemoguardrails/server/experimental/routers/passthrough.py
+- nemoguardrails/server/hooks/__init__.py
+- nemoguardrails/server/hooks/adapters.py
+- nemoguardrails/server/hooks/app.py
+- nemoguardrails/server/hooks/checking.py
+- nemoguardrails/server/hooks/schemas.py
+- nemoguardrails/server/hooks/tool_policy.py
+- nemoguardrails/server/metrics.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/server/schemas/openai.py
+- nemoguardrails/server/schemas/utils.py
+- nemoguardrails/singleton.py
+- nemoguardrails/streaming.py
+- nemoguardrails/telemetry.py
+- nemoguardrails/testing/__init__.py
+- nemoguardrails/testing/chat_harness.py
+- nemoguardrails/testing/fake_model.py
+- nemoguardrails/testing/fixtures.py
+- nemoguardrails/testing/http.py
+- nemoguardrails/tracing/__init__.py
+- nemoguardrails/tracing/adapters/__init__.py
+- nemoguardrails/tracing/adapters/base.py
+- nemoguardrails/tracing/adapters/filesystem.py
+- nemoguardrails/tracing/adapters/opentelemetry.py
+- nemoguardrails/tracing/adapters/registry.py
+- nemoguardrails/tracing/constants.py
+- nemoguardrails/tracing/interaction_types.py
+- nemoguardrails/tracing/span_extractors.py
+- nemoguardrails/tracing/span_format.py
+- nemoguardrails/tracing/span_formatting.py
+- nemoguardrails/tracing/spans.py
+  - Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- nemoguardrails/tracing/tracer.py
+- nemoguardrails/types.py
+- nemoguardrails/utils.py
+- PKG-INFO
+- README.md
+--------------------------------------------------------------------------------
+
+* Other Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENCES-3rd-party
+  - Copyright (c) 2023 Mckay Wrigley
+--------------------------------------------------------------------------------
+
+* Copyrights *
+Apache-2.0
+- Copyright (c) 2023-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+- Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+MIT
+- Copyright (c) 2023 Mckay Wrigley
+
+* Package Info *
+
+Authors: NVIDIA <nemoguardrails@nvidia.com>
+Package Manager: Pip
+Project URL: https://pypi.org/project/nemoguardrails/
+Package Download URL: https://files.pythonhosted.org/packages/2c/24/ca3120a6ff7eeebb1ae6e88bf33868019a567501e7efa9dec93875f1b0d7/nemoguardrails-0.25.0.tar.gz
+Dependency Path: nemoguardrails
+
+--------------------------------------------------------------------------------
+Package Title: openai (2.54.0)
+
+Package Locator: pip+openai$2.54.0
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+The official Python library for the openai API
+
+* Declared Licenses *
+Apache-2.0
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c) 2026 OpenAI
+--------------------------------------------------------------------------------
+
+* Copyrights *
+Apache-2.0
+- Copyright (c) 2026 OpenAI
+
+* Package Info *
+
+Authors: OpenAI <support@openai.com>
+Package Manager: Pip
+Project URL: https://pypi.org/project/openai/
+Package Download URL: https://files.pythonhosted.org/packages/50/9a/8c75e8c8a5b407a0586faeb2afac91674ff955c191ecc1d6d3b6669f6788/openai-2.54.0.tar.gz
+Dependency Path: openai
+
+--------------------------------------------------------------------------------
+Package Title: presidio-analyzer (2.2.366)
+
+Package Locator: pip+presidio-analyzer$2.2.366
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+Presidio Analyzer package
+
+* Declared Licenses *
+MIT
+
+* Package Info *
+
+Authors: presidio@dataprivacystack.org
+Package Manager: Pip
+Project URL: https://pypi.org/project/presidio-analyzer/
+Package Download URL: https://files.pythonhosted.org/packages/40/82/5e7511329ed66898b45a83fcff0e4bb7baecde1df42f16c8c144014e5e87/presidio_analyzer-2.2.366.tar.gz
+Dependency Path: presidio-analyzer
+
+--------------------------------------------------------------------------------
+Package Title: presidio-anonymizer (2.2.366)
+
+Package Locator: pip+presidio-anonymizer$2.2.366
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+Presidio Anonymizer package - replaces analyzed text with desired values.
+
+* Declared Licenses *
+MIT
+
+* Package Info *
+
+Authors: presidio@dataprivacystack.org
+Package Manager: Pip
+Project URL: https://pypi.org/project/presidio-anonymizer/
+Package Download URL: https://files.pythonhosted.org/packages/77/5e/ecc26a46a5f3024a0f84c55782b0c2620212c10a8c44e0623fb5b6b0db5e/presidio_anonymizer-2.2.366.tar.gz
+Dependency Path: presidio-anonymizer
+
+--------------------------------------------------------------------------------
+Package Title: pysqlite3-binary (0.5.4.post2)
+
+Package Locator: pip+pysqlite3-binary$0.5.4.post2
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+DB-API 2.0 interface for Sqlite 3.x
+
+* Declared Licenses *
+zlib-acknowledgement
+
+* Other Licenses *
+Zlib
+--------------------------------------------------------------------------------
+File matches:
+- pysqlite3_binary-0.5.4.post2.dist-info/licenses/LICENSE
+  - Copyright (c) 2004-2007 Gerhard Häring
+- pysqlite3/__init__.py
+  - Copyright (c) 2005 Gerhard Haring <gh@ghaering.de>
+- pysqlite3/dbapi2.py
+  - Copyright (c) 2004-2005 Gerhard Häring <gh@ghaering.de>
+--------------------------------------------------------------------------------
+
+* Copyrights *
+Zlib
+- Copyright (c) 2005 Gerhard Haring <gh@ghaering.de>
+- Copyright (c) 2004-2007 Gerhard Häring
+- Copyright (c) 2004-2005 Gerhard Häring <gh@ghaering.de>
+
+* Package Info *
+
+Authors: coleifer@gmail.com
+Package Manager: Pip
+Project URL: https://github.com/coleifer/pysqlite3
+Package Download URL: https://files.pythonhosted.org/packages/a1/a6/9d2a7279478a14890b9a0f5f7dfd7084b0c6180d7d93949c2cec8d307bc2/pysqlite3_binary-0.5.4.post2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Dependency Path: pysqlite3-binary
+
+--------------------------------------------------------------------------------
+Package Title: python-dotenv (1.2.4)
+
+Package Locator: pip+python-dotenv$1.2.4
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+Read key-value pairs from a .env file and set them as environment variables
+
+* Declared Licenses *
+BSD-3-Clause
+--------------------------------------------------------------------------------
+File matches:
+- docs/license.md
+  - Copyright (c) 2014 Saurabh Kumar (python-dotenv), 2013, Ted Tieken (django-dotenv-rw), 2013, Jacob Kaplan-Moss (django-dotenv)
+- LICENSE
+  - Copyright (c) 2014 Saurabh Kumar (python-dotenv), 2013, Ted Tieken (django-dotenv-rw), 2013, Jacob Kaplan-Moss (django-dotenv)
+--------------------------------------------------------------------------------
+
+* Copyrights *
+BSD-3-Clause
+- Copyright (c) 2014 Saurabh Kumar (python-dotenv), 2013, Ted Tieken (django-dotenv-rw), 2013, Jacob Kaplan-Moss (django-dotenv)
+
+* Package Info *
+
+Authors: Saurabh Kumar <me+github@saurabh-kumar.com>
+Package Manager: Pip
+Project URL: https://pypi.org/project/python-dotenv/
+Package Download URL: https://files.pythonhosted.org/packages/74/26/2fbeedb218a787a5eea551c7532cac4e009f83d689dd2faa0d0353473f86/python_dotenv-1.2.4.tar.gz
+Dependency Path: python-dotenv
+
+--------------------------------------------------------------------------------
+Package Title: PyYAML (6.0.4)
+
+Package Locator: pip+pyyaml$6.0.4
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+YAML parser and emitter for Python
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- pyyaml-6.0.4.dist-info/licenses/LICENSE
+  - Copyright (c) 2006-2016 Kirill Simonov
+  - Copyright (c) 2017-2021 Ingy döt Net
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2017-2021 Ingy döt Net
+- Copyright (c) 2006-2016 Kirill Simonov
+
+* Package Info *
+
+Authors: xi@resolvent.net
+Package Manager: Pip
+Project URL: https://pyyaml.org/
+Package Download URL: https://files.pythonhosted.org/packages/b4/d6/10c1227ed099bde0d79f826e919495100a6f6052a1f38090181cbf83f863/pyyaml-6.0.4-cp310-cp310-macosx_10_15_x86_64.whl
+Dependency Path: pyyaml
+
+--------------------------------------------------------------------------------
+Package Title: react (19.3.1)
+
+Package Locator: npm+react$19.3.1
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+React is a JavaScript library for building user interfaces.
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- cjs/react-compiler-runtime.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-compiler-runtime.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-compiler-runtime.profiling.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-dev-runtime.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-dev-runtime.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-dev-runtime.profiling.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-dev-runtime.react-server.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-dev-runtime.react-server.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-runtime.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-runtime.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-runtime.profiling.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-runtime.react-server.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-jsx-runtime.react-server.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react.react-server.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react.react-server.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- compiler-runtime.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- LICENSE
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Meta Platforms, Inc. and affiliates.
+
+* Package Info *
+
+Authors: opensource+npm@fb.com, react-core@meta.com
+Package Manager: NPM
+Project URL: https://react.dev/
+Package Download URL: https://registry.npmjs.org/react/-/react-19.3.1.tgz
+Dependency Path: react > react-dom > react
+
+--------------------------------------------------------------------------------
+Package Title: react-dom (19.3.1)
+
+Package Locator: npm+react-dom$19.3.1
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+React package for working with the DOM.
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- cjs/react-dom-client.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-client.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-profiling.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-profiling.profiling.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-server-legacy.browser.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server-legacy.browser.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server-legacy.node.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server-legacy.node.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server.browser.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server.browser.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server.bun.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-server.bun.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-server.edge.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server.edge.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+  - Copyright (c) 2011 Gary Court
+- cjs/react-dom-server.node.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-server.node.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-test-utils.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom-test-utils.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom.react-server.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/react-dom.react-server.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- LICENSE
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Meta Platforms, Inc. and affiliates.
+- Copyright (c) 2011 Gary Court
+
+* Package Info *
+
+Authors: opensource+npm@fb.com, react-core@meta.com
+Package Manager: NPM
+Project URL: https://react.dev/
+Package Download URL: https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz
+Dependency Path: react-dom
+
+--------------------------------------------------------------------------------
+Package Title: remark-gfm (4.0.1)
+
+Package Locator: npm+remark-gfm$4.0.1
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+remark plugin to support GFM (autolink literals, footnotes, strikethrough, tables, tasklists)
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: johnotander@gmail.com, remcohaszing@gmail.com, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/remarkjs/remark-gfm#readme
+Package Download URL: https://registry.npmjs.org/remark-gfm/-/remark-gfm-4.0.1.tgz
+Dependency Path: remark-gfm
+
+--------------------------------------------------------------------------------
+Package Title: remark-parse (11.0.0)
+
+Package Locator: npm+remark-parse$11.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+remark plugin to add support for parsing markdown input
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: johnotander@gmail.com, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://remark.js.org/
+Package Download URL: https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz
+Dependency Path: remark-gfm > remark-parse
+
+--------------------------------------------------------------------------------
+Package Title: remark-stringify (11.0.0)
+
+Package Locator: npm+remark-stringify$11.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+remark plugin to add support for serializing markdown
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: johnotander@gmail.com, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://remark.js.org/
+Package Download URL: https://registry.npmjs.org/remark-stringify/-/remark-stringify-11.0.0.tgz
+Dependency Path: remark-gfm > remark-stringify
+
+--------------------------------------------------------------------------------
+Package Title: scheduler (0.28.0)
+
+Package Locator: npm+scheduler$0.28.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Cooperative scheduler for the browser environment.
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- cjs/scheduler-unstable_mock.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/scheduler-unstable_mock.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/scheduler-unstable_post_task.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/scheduler-unstable_post_task.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/scheduler.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/scheduler.native.development.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/scheduler.native.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- cjs/scheduler.production.js
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- LICENSE
+  - Copyright (c)  Meta Platforms, Inc. and affiliates.
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Meta Platforms, Inc. and affiliates.
+
+* Package Info *
+
+Authors: opensource+npm@fb.com, react-core@meta.com
+Package Manager: NPM
+Project URL: https://react.dev/
+Package Download URL: https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz
+Dependency Path: react-dom > scheduler
+
+--------------------------------------------------------------------------------
+Package Title: spacy (3.8.18)
+
+Package Locator: pip+spacy$3.8.18
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+Industrial-strength Natural Language Processing (NLP) in Python
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE
+  - Copyright (c) 2016-2024 ExplosionAI GmbH, 2016 spaCy GmbH, 2015 Matthew Honnibal
+- licenses/3rd_party_licenses.txt
+  - Copyright (c) 2001-2002 Enthought, Inc. 2003-2023, SciPy Developers.
+  - Copyright (c) 2005-2020 NumPy Developers.
+  - Copyright (c) 2007–2019 The scikit-learn developers.
+  - Copyright (c) 2016 Viet-Trung Tran
+  - Copyright (c) 2017-2019 Jason R. Coombs, Barry Warsaw
+  - Copyright (c) 2021 Fujimoto Seiji <fujimoto@ceptord.net>
+  - Copyright (c) 2021 Max Bachmann <kontakt@maxbachmann.de>
+  - Copyright (c) 2022 Michael Weiss <code@mweiss.ch>
+  - Copyright (c) 2022 Nick Mazuk
+- spacy/matcher/polyleven.c
+  - Copyright (c) 2021 Fujimoto Seiji <fujimoto@ceptord.net>
+  - Copyright (c) 2021 Max Bachmann <kontakt@maxbachmann.de>
+  - Copyright (c) 2022 Michael Weiss <code@mweiss.ch>
+  - Copyright (c) 2022 Nick Mazuk
+--------------------------------------------------------------------------------
+
+* Other Licenses *
+BSD-3-Clause, Apache-2.0, CC-BY-4.0
+
+* BSD-3-Clause *
+--------------------------------------------------------------------------------
+File matches:
+- licenses/3rd_party_licenses.txt
+  - Copyright (c) 2001-2002 Enthought, Inc. 2003-2023, SciPy Developers.
+  - Copyright (c) 2005-2020 NumPy Developers.
+  - Copyright (c) 2007–2019 The scikit-learn developers.
+  - Copyright (c) 2016 Viet-Trung Tran
+  - Copyright (c) 2017-2019 Jason R. Coombs, Barry Warsaw
+  - Copyright (c) 2021 Fujimoto Seiji <fujimoto@ceptord.net>
+  - Copyright (c) 2021 Max Bachmann <kontakt@maxbachmann.de>
+  - Copyright (c) 2022 Michael Weiss <code@mweiss.ch>
+  - Copyright (c) 2022 Nick Mazuk
+--------------------------------------------------------------------------------
+
+* Apache-2.0 *
+--------------------------------------------------------------------------------
+File matches:
+- licenses/3rd_party_licenses.txt
+  - Copyright (c) 2001-2002 Enthought, Inc. 2003-2023, SciPy Developers.
+  - Copyright (c) 2005-2020 NumPy Developers.
+  - Copyright (c) 2007–2019 The scikit-learn developers.
+  - Copyright (c) 2016 Viet-Trung Tran
+  - Copyright (c) 2017-2019 Jason R. Coombs, Barry Warsaw
+  - Copyright (c) 2021 Fujimoto Seiji <fujimoto@ceptord.net>
+  - Copyright (c) 2021 Max Bachmann <kontakt@maxbachmann.de>
+  - Copyright (c) 2022 Michael Weiss <code@mweiss.ch>
+  - Copyright (c) 2022 Nick Mazuk
+- spacy/lang/sr/lemma_lookup_licence.txt
+  - Copyright (c)  InProceedings{ljubesic16-new,
+--------------------------------------------------------------------------------
+
+* CC-BY-4.0 *
+--------------------------------------------------------------------------------
+File matches:
+- spacy/tests/lang/fo/test_tokenizer.py
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2016-2024 ExplosionAI GmbH, 2016 spaCy GmbH, 2015 Matthew Honnibal
+- Copyright (c) 2005-2020 NumPy Developers.
+- Copyright (c) 2007–2019 The scikit-learn developers.
+- Copyright (c) 2016 Viet-Trung Tran
+- Copyright (c) 2017-2019 Jason R. Coombs, Barry Warsaw
+- Copyright (c) 2021 Fujimoto Seiji <fujimoto@ceptord.net>
+- Copyright (c) 2021 Max Bachmann <kontakt@maxbachmann.de>
+- Copyright (c) 2022 Nick Mazuk
+- Copyright (c) 2022 Michael Weiss <code@mweiss.ch>
+- Copyright (c) 2001-2002 Enthought, Inc. 2003-2023, SciPy Developers.
+BSD-3-Clause
+- Copyright (c) 2005-2020 NumPy Developers.
+- Copyright (c) 2007–2019 The scikit-learn developers.
+- Copyright (c) 2016 Viet-Trung Tran
+- Copyright (c) 2017-2019 Jason R. Coombs, Barry Warsaw
+- Copyright (c) 2021 Fujimoto Seiji <fujimoto@ceptord.net>
+- Copyright (c) 2021 Max Bachmann <kontakt@maxbachmann.de>
+- Copyright (c) 2022 Nick Mazuk
+- Copyright (c) 2022 Michael Weiss <code@mweiss.ch>
+- Copyright (c) 2001-2002 Enthought, Inc. 2003-2023, SciPy Developers.
+Apache-2.0
+- Copyright (c) 2005-2020 NumPy Developers.
+- Copyright (c) 2007–2019 The scikit-learn developers.
+- Copyright (c) 2016 Viet-Trung Tran
+- Copyright (c) 2017-2019 Jason R. Coombs, Barry Warsaw
+- Copyright (c) 2021 Fujimoto Seiji <fujimoto@ceptord.net>
+- Copyright (c) 2021 Max Bachmann <kontakt@maxbachmann.de>
+- Copyright (c) 2022 Nick Mazuk
+- Copyright (c) 2022 Michael Weiss <code@mweiss.ch>
+- Copyright (c) 2001-2002 Enthought, Inc. 2003-2023, SciPy Developers.
+- Copyright (c) InProceedings{ljubesic16-new,
+
+* Package Info *
+
+Authors: contact@explosion.ai
+Package Manager: Pip
+Project URL: https://spacy.io/
+Package Download URL: https://files.pythonhosted.org/packages/01/3a/1805baf651a20b9f2dbc2e76bc9ba085028175a9d104c5e72da514e34c50/spacy-3.8.18.tar.gz
+Dependency Path: spacy
+
+--------------------------------------------------------------------------------
+Package Title: trough (2.2.0)
+
+Package Locator: npm+trough$2.2.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+`trough` is middleware
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/wooorm/trough#readme
+Package Download URL: https://registry.npmjs.org/trough/-/trough-2.2.0.tgz
+Dependency Path: remark-gfm > remark-parse > unified > trough > remark-gfm > remark-stringify > unified > trough > remark-gfm > unified > trough
+
+--------------------------------------------------------------------------------
+Package Title: unified (11.0.5)
+
+Package Locator: npm+unified$11.0.5
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+parse, inspect, transform, and serialize content through syntax trees
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: remcohaszing@gmail.com, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://unifiedjs.com/
+Package Download URL: https://registry.npmjs.org/unified/-/unified-11.0.5.tgz
+Dependency Path: remark-gfm > remark-parse > unified > remark-gfm > remark-stringify > unified > remark-gfm > unified
+
+--------------------------------------------------------------------------------
+Package Title: unist-util-is (6.0.1)
+
+Package Locator: npm+unist-util-is$6.0.1
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+unist utility to check if a node passes a test
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/unist-util-is#readme
+Package Download URL: https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.1.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > unist-util-visit-parents > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > mdast-util-phrasing > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > unist-util-visit > unist-util-is > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > unist-util-is > remark-gfm > remark-stringify > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > unist-util-is
+
+--------------------------------------------------------------------------------
+Package Title: unist-util-stringify-position (4.0.0)
+
+Package Locator: npm+unist-util-stringify-position$4.0.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+unist utility to serialize a node, position, or point as a human readable location
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/unist-util-stringify-position#readme
+Package Download URL: https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-from-markdown > unist-util-stringify-position > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-from-markdown > unist-util-stringify-position > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-from-markdown > unist-util-stringify-position > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-from-markdown > unist-util-stringify-position > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-from-markdown > unist-util-stringify-position > remark-gfm > remark-parse > mdast-util-from-markdown > unist-util-stringify-position > remark-gfm > remark-parse > unified > vfile > vfile-message > unist-util-stringify-position > remark-gfm > remark-stringify > unified > vfile > vfile-message > unist-util-stringify-position > remark-gfm > unified > vfile > vfile-message > unist-util-stringify-position
+
+--------------------------------------------------------------------------------
+Package Title: unist-util-visit (5.2.0)
+
+Package Locator: npm+unist-util-visit$5.2.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+unist utility to visit nodes
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/unist-util-visit#readme
+Package Download URL: https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.2.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > unist-util-visit > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > unist-util-visit > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > unist-util-visit > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > unist-util-visit > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > unist-util-visit > remark-gfm > remark-stringify > mdast-util-to-markdown > unist-util-visit
+
+--------------------------------------------------------------------------------
+Package Title: unist-util-visit-parents (6.1.0)
+
+Package Locator: npm+unist-util-visit-parents$6.1.0
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+unist utility to recursively walk over nodes, with ancestral information
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: keith@mcknig.ht, tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/syntax-tree/unist-util-visit-parents#readme
+Package Download URL: https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.1.0.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-autolink-literal > mdast-util-find-and-replace > unist-util-visit-parents > remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents > remark-gfm > remark-stringify > mdast-util-to-markdown > unist-util-visit > unist-util-visit-parents
+
+--------------------------------------------------------------------------------
+Package Title: uvicorn (0.54.0)
+
+Package Locator: pip+uvicorn$0.54.0
+
+Package Depth: Direct
+--------------------------------------------------------------------------------
+
+The lightning-fast ASGI server.
+
+* Declared Licenses *
+BSD-3-Clause
+--------------------------------------------------------------------------------
+File matches:
+- LICENSE.md
+  - Copyright (c) 2017 present, [Encode OSS Ltd](https://www.encode.io/).
+- uvicorn/_types.py
+  - Copyright (c)  Django Software Foundation and individual contributors.
+--------------------------------------------------------------------------------
+
+* Copyrights *
+BSD-3-Clause
+- Copyright (c) 2017 present, [Encode OSS Ltd](https://www.encode.io/).
+- Copyright (c) Django Software Foundation and individual contributors.
+
+* Package Info *
+
+Authors: Tom Christie <tom@tomchristie.com>
+Package Manager: Pip
+Project URL: https://pypi.org/project/uvicorn/
+Package Download URL: https://files.pythonhosted.org/packages/da/34/30e9280707135d2cfc589dfff3cb796bd07a3aeb1a3e415ba09dd89d7bb4/uvicorn-0.54.0.tar.gz
+Dependency Path: uvicorn
+
+--------------------------------------------------------------------------------
+Package Title: vfile (6.0.3)
+
+Package Locator: npm+vfile$6.0.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Virtual file format for text processing
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- lib/minpath.browser.js
+  - Copyright (c)  Joyent, Inc. and other Node contributors.
+  - Copyright (c) 2013 James Halliday
+- license
+  - Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2013 James Halliday
+- Copyright (c) Joyent, Inc. and other Node contributors.
+- Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/vfile/vfile#readme
+Package Download URL: https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz
+Dependency Path: remark-gfm > remark-parse > unified > vfile > remark-gfm > remark-stringify > unified > vfile > remark-gfm > unified > vfile
+
+--------------------------------------------------------------------------------
+Package Title: vfile-message (4.0.3)
+
+Package Locator: npm+vfile-message$4.0.3
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+vfile utility to create a virtual message
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c)  Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/vfile/vfile-message#readme
+Package Download URL: https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.3.tgz
+Dependency Path: remark-gfm > remark-parse > unified > vfile > vfile-message > remark-gfm > remark-stringify > unified > vfile > vfile-message > remark-gfm > unified > vfile > vfile-message
+
+--------------------------------------------------------------------------------
+Package Title: zwitch (2.0.4)
+
+Package Locator: npm+zwitch$2.0.4
+
+Package Depth: Transitive
+--------------------------------------------------------------------------------
+
+Handle values based on a property
+
+* Declared Licenses *
+MIT
+--------------------------------------------------------------------------------
+File matches:
+- license
+  - Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+- package.json
+--------------------------------------------------------------------------------
+
+* Copyrights *
+MIT
+- Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com>
+
+* Package Info *
+
+Authors: tituswormer@gmail.com
+Package Manager: NPM
+Project URL: https://github.com/wooorm/zwitch#readme
+Package Download URL: https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz
+Dependency Path: remark-gfm > mdast-util-gfm > mdast-util-gfm-footnote > mdast-util-to-markdown > zwitch > remark-gfm > mdast-util-gfm > mdast-util-gfm-strikethrough > mdast-util-to-markdown > zwitch > remark-gfm > mdast-util-gfm > mdast-util-gfm-table > mdast-util-to-markdown > zwitch > remark-gfm > mdast-util-gfm > mdast-util-gfm-task-list-item > mdast-util-to-markdown > zwitch > remark-gfm > mdast-util-gfm > mdast-util-to-markdown > zwitch > remark-gfm > remark-stringify > mdast-util-to-markdown > zwitch
+
+
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+
+Report Generated by FOSSA on 2026-12-1
